@@ -14,6 +14,8 @@ class Hotfix < Formula
     ENV["UV_TOOL_BIN_DIR"] = bin.to_s
     ENV["UV_PYTHON_INSTALL_DIR"] = (libexec/"python").to_s
     system "uv", "tool", "install", "--python", python, buildpath
+    tool_python = libexec/"hotfix-coder/bin/python"
+    system "uv", "pip", "install", "--python", tool_python, "tzdata"
   end
 
   test do
