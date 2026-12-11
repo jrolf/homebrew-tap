@@ -1,8 +1,8 @@
 class Hotfix < Formula
   desc "Terminal coding agent, Slate and Warm Paper TUI, and Rich REPL"
   homepage "https://hotfixcoder.com"
-  url "https://files.pythonhosted.org/packages/63/77/7d310040fc04267c571598fb0c85fe62a243222c30201c597fe253f21891/hotfix_coder-0.14.0.tar.gz"
-  sha256 "0448806f5c8886546c328f1372938c748fa87e59bec4bd25bad8c473ff668c11"
+  url "https://files.pythonhosted.org/packages/ac/ca/e9af605fffacb2ccb3f1f29e09103871b7d312a23590c51c19775eb68550/hotfix_coder-0.14.1.tar.gz"
+  sha256 "6f60d31ec355ea881bdf80ee5ab0b3b23fa3b10601c6dde2986f6a5f1855ef4a"
   license "MIT"
 
   depends_on "python@3.12"
@@ -19,6 +19,6 @@ class Hotfix < Formula
   end
 
   test do
-    assert_match "0.14.0", shell_output("#{bin}/hotfix --version")
+    assert_match "0.14.1", shell_output("#{bin}/hotfix --version")
   end
 end
