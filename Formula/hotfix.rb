@@ -1,8 +1,8 @@
 class Hotfix < Formula
   desc "Terminal coding agent, Neo V7 full-screen TUI, and Rich REPL"
   homepage "https://hotfixcoder.com"
-  url "https://files.pythonhosted.org/packages/a8/58/45a0de7339a0110f5d605fe6e00f4cf5992a192b2545b29f1042fc92c8d2/hotfix_coder-0.16.4.tar.gz"
-  sha256 "f7be066c49deb7d3b9531897b5eb03309b521f5d393ba330d756f62316ea9ffe"
+  url "https://files.pythonhosted.org/packages/43/5a/7e79f84772f0b03e5c2c9ade83b02785bd70c4c394ef8366d1a02d6bce4b/hotfix_coder-0.16.5.tar.gz"
+  sha256 "9ca7bab0235724b5d16c352a25aed415a791d59a5c7730ffd2257495abb502c1"
   license "MIT"
 
   depends_on "python@3.12"
@@ -19,6 +19,6 @@ class Hotfix < Formula
   end
 
   test do
-    assert_match "0.16.4", shell_output("#{bin}/hotfix --version")
+    assert_match "0.16.5", shell_output("#{bin}/hotfix --version")
   end
 end
